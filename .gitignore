@@ -1,0 +1,17 @@
+# Ignorar arquivos temporários do sistema
+*.log
+*.tmp
+
+# Ignorar pastas do Python
+__pycache__/
+*.pyc
+
+# Ignorar ambiente virtual
+.venv/
+
+# Ignorar configurações locais do VSCode
+.vscode/
+
+# Ignorar arquivos do sistema operacional
+.DS_Store
+Thumbs.db
